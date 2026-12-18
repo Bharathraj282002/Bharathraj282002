@@ -55,7 +55,7 @@
 <h2 align="center">👾 Pac-Man Contribution Game</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Bharathraj282002/Bharathraj282002/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph" />
+  <img src="https://raw.githubusercontent.com/Bharathraj282002/Bharathraj282002/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man contribution graph" />
 </p>
 
 ---
