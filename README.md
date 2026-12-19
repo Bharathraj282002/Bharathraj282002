@@ -1,5 +1,5 @@
 
-<h1 align="center">👋 Hi, I'm Bharathraj R</h1>
+<h1 align="center"> Bharathraj R</h1>
 
 <h3 align="center">
   B.E. Mechanical Engineering | Minor in AI & Data Science
